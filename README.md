@@ -2,8 +2,8 @@
 
 Latihan / Case Study Pemrograman Berorientasi Objek (PBO) **Thread dan Database pada Java**
 
-- **Nama:** Alya Zulfadila
-- **NIM:** F1D02510102
+**Nama:** Alya Zulfadila
+**NIM:** F1D02510102
 
 ---
 
