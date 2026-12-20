@@ -1,4 +1,4 @@
-# Aplikasi Pemesanan Juice Bar (Java Swing, MySQL & Thread)
+# Aplikasi Pemesanan Juice Bar Implementasi Java Swing, MySQL & Thread
 
 Latihan / Case Study Pemrograman Berorientasi Objek (PBO) **Thread dan Database pada Java**
 
