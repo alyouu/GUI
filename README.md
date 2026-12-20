@@ -118,6 +118,5 @@ Setelah memilih **Yes**, data **ID #2** terhapus dari tabel (`Status: Deleted!`,
 
 
 Verifikasi akhir di database MariaDB/MySQL (`ID #1 Alya` dan `ID #3 Joy` tersisa):
-<img width="1034" height="701" alt="Screenshot (1957)" src="https://github.com/user-attachments/assets/1a0da244-2a02-43db-8966-43ba9de3363c" />
-
+<img width="884" height="252" alt="Screenshot (1958)" src="https://github.com/user-attachments/assets/97a3d134-c917-4f4b-b025-a71515bb6b2b" />
 
