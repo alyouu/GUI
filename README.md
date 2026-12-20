@@ -71,15 +71,14 @@ File `mysql-connector-j-26.10.0.jar` sudah disalin ke folder `lib/` dan diimport
 ---
 
 ### 2. Create + Thread & GUI: Disable Button & `Status: Saving...` (Ketentuan 2, 3 & 4)
-Saat pesanan **Alya** (`Fresh Orange`, `2` gelas) dikirim dengan tombol **Tambah**, seluruh tombol otomatis dinonaktifkan (*disabled*) dan label status pojok kiri bawah menampilkan **`Status: Saving...`** selama query dijalankan di background `Thread`.
+Saat pesanan **Ryo** (`Berry Breze`, `5` gelas) dikirim dengan tombol **Tambah**, seluruh tombol otomatis dinonaktifkan (*disabled*) dan label status pojok kiri bawah menampilkan **`Status: Saving...`** selama query dijalankan di background `Thread`.
 <img width="1042" height="715" alt="Screenshot (1950)" src="https://github.com/user-attachments/assets/68f43ace-9f6e-454f-a638-77282f055129" />
 
 
 
 Setelah proses simpan selesai, `SwingUtilities.invokeLater(...)` memperbarui tabel. Verifikasi di MariaDB (`SELECT * FROM pesanan;`) membuktikan data masuk ke database:
-<img width="892" height="240" alt="Screenshot (195<img width="1042" height="693" alt="Screenshot (1952)" src="https://github.com/user-attachments/assets/b1d3c7c5-83f3-4e9c-8d11-324eec585a0f" />
-<img width="1042" height="693" alt="Screenshot (1952)" src="https://github.com/user-attachments/assets/4f376d23-f8aa-4126-9c84-dde158adfdee" />
-1)" src="https://github.com/user-attachments/assets/c457e165-1ad0-4be6-81b9-775c4729aefc" />
+<img width="892" height="240" alt="Screenshot (1951)" src="https://github.com/user-attachments/assets/c37fbc88-cfa7-4538-a243-c7dc46a97ad8" />
+
 
 
 
